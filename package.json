@@ -1,0 +1,22 @@
+{
+  "compiler": "1.0.0",
+  "credits": [
+    "Muhammad H. Ali (mali5820k)"
+  ],
+  "dependencies": [],
+  "license": "MIT",
+  "name": "digest",
+  "repository": "https://github.com/mali5820k/clyth-digest",
+  "resources": [
+    "README.md",
+    "examples/hash-file.clyth",
+    "tests/check.py",
+    "ExternalLicenses.json",
+    "ExternalLicenses.md",
+    "UPSTREAM_PROVENANCE.md",
+    "scripts/render-licenses.py",
+    "third-party-notices/monocypher-blake2b/1-LICENCE.md",
+    "third-party-notices/monocypher-blake2b/source-header-1.txt"
+  ],
+  "version": "0.1.0"
+}
